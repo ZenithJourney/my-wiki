@@ -2,7 +2,11 @@
 
 基于 [MkDocs Material](https://squidfunk.github.io/mkdocs-material/) 的个人知识库，纯 Markdown + Git 管理。
 
-> 仓库为私有：线上 Pages 已下线，查看内容请用 GitHub 网页（登录 `ZenithJourney`）或本地 `mkdocs serve`。
+> 仓库已公开，线上站点：<https://zenithjourney.github.io/my-wiki/>（推送 `main` 后由 GitHub Actions 自动构建发布）。
+
+## 与 Obsidian 的关系
+
+本仓库是**独立的 Git 知识库**，与本地 Obsidian 库（`C:\Users\L\Documents\Obsidian知识库`）**内容互不相通**：不自动同步、不互相读写、不再从 Obsidian 导入笔记。目录命名沿用 Obsidian 的体系只是历史原因，两者各自演进。
 
 ## 日常写作流程（纯 Git）
 
@@ -21,7 +25,7 @@ git commit -m "docs: 说明这次改了什么"
 git push
 ```
 
-## 目录结构（与 Obsidian 知识库一致）
+## 目录结构
 
 ```
 my-wiki/
