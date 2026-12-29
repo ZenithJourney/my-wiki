@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "history_directory": ".kb/history",
+  "types": {
+    "文案灵感": {
+      "directory": "00_Inbox",
+      "status": "已保存"
+    }
+  },
+  "limits": {
+    "content_max": 50000,
+    "title_max": 60,
+    "source_max": 80,
+    "source_id_max": 160,
+    "tags_max": 10,
+    "tag_max": 24,
+    "sections_max": 6,
+    "section_heading_max": 20,
+    "section_body_max": 20000,
+    "related_max": 10,
+    "related_note_max": 300
+  },
+  "reserved_sections": ["原话", "相关笔记", "修订记录"]
+}
