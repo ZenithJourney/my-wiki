@@ -42,9 +42,18 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - 快速开始:
-      - 本地预览与发布: getting-started/preview.md
-      - 写第一篇笔记: getting-started/first-note.md
-  - 学习笔记:
-      - Git 基础: notes/git-basics.md
-  - 关于: about.md
+  - 00_Inbox · 灵感收集: 00_Inbox/index.md
+  - 01_Projects · 进行中: 01_Projects/index.md
+  - 02_Areas · 长期领域: 02_Areas/index.md
+  - 03_Resources · 参考资料:
+      - 目录说明: 03_Resources/index.md
+      - Git 基础: 03_Resources/git-basics.md
+  - 04_Archive · 归档: 04_Archive/index.md
+  - 05_Skills · 技能与流程:
+      - 目录说明: 05_Skills/index.md
+      - 本地预览与发布: 05_Skills/preview.md
+      - 写第一篇笔记: 05_Skills/first-note.md
+  - 06_Wiki · 知识库自身:
+      - 目录说明: 06_Wiki/index.md
+      - 关于本站: 06_Wiki/about.md
+  - 07_Diary · 日记: 07_Diary/index.md
