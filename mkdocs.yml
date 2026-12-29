@@ -42,18 +42,38 @@ markdown_extensions:
 
 nav:
   - 首页: index.md
-  - 00_Inbox · 灵感收集: 00_Inbox/index.md
+  - 00_Inbox · 灵感收集:
+      - 目录说明: 00_Inbox/index.md
+      - 一头扎进大山里: 00_Inbox/一头扎进大山里.md
+      - 近黄昏，享受此刻: 00_Inbox/近黄昏，享受此刻.md
   - 01_Projects · 进行中: 01_Projects/index.md
   - 02_Areas · 长期领域: 02_Areas/index.md
   - 03_Resources · 参考资料:
       - 目录说明: 03_Resources/index.md
       - Git 基础: 03_Resources/git-basics.md
+      - 上下文瘦身提示词：8 件事对照表: 03_Resources/上下文瘦身提示词：8 件事对照表.md
+      - 批量删除括号内文字：制作过程与重点: 03_Resources/批量删除括号内文字：制作过程与重点.md
   - 04_Archive · 归档: 04_Archive/index.md
   - 05_Skills · 技能与流程:
       - 目录说明: 05_Skills/index.md
+      - 从灵感到发布: 05_Skills/从灵感到发布.md
+      - 创作提示词: 05_Skills/创作提示词.md
+      - 自动化入库: 05_Skills/自动化入库.md
+      - 模板:
+          - 灵感模板: 05_Skills/模板/灵感模板.md
+          - 口播项目模板: 05_Skills/模板/口播项目模板.md
+          - 知识卡模板: 05_Skills/模板/知识卡模板.md
+          - 对标资料模板: 05_Skills/模板/对标资料模板.md
+          - 发布复盘模板: 05_Skills/模板/发布复盘模板.md
+          - 日记模板: 05_Skills/模板/日记模板.md
       - 本地预览与发布: 05_Skills/preview.md
       - 写第一篇笔记: 05_Skills/first-note.md
   - 06_Wiki · 知识库自身:
       - 目录说明: 06_Wiki/index.md
+      - 技能索引: 06_Wiki/技能索引.md
+      - 数据基线: 06_Wiki/数据基线.md
+      - 资产入库规则: 06_Wiki/资产入库规则.md
       - 关于本站: 06_Wiki/about.md
-  - 07_Diary · 日记: 07_Diary/index.md
+  - 07_Diary · 日记:
+      - 目录说明: 07_Diary/index.md
+      - 2026-12-25: 07_Diary/2026-12-25.md
