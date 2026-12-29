@@ -1,0 +1,50 @@
+site_name: 我的知识库
+site_description: 基于 MkDocs Material + GitHub Pages 的个人知识库
+site_url: https://zenithjourney.github.io/my-wiki/
+repo_name: ZenithJourney/my-wiki
+repo_url: https://github.com/ZenithJourney/my-wiki
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  language: zh
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      toggle:
+        icon: material/brightness-7
+        name: 切换到深色模式
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      toggle:
+        icon: material/brightness-4
+        name: 切换到浅色模式
+  features:
+    - navigation.instant
+    - navigation.top
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - pymdownx.details
+  - pymdownx.superfences
+  - pymdownx.highlight
+  - pymdownx.tabbed:
+      alternate_style: true
+
+nav:
+  - 首页: index.md
+  - 快速开始:
+      - 本地预览与发布: getting-started/preview.md
+      - 写第一篇笔记: getting-started/first-note.md
+  - 学习笔记:
+      - Git 基础: notes/git-basics.md
+  - 关于: about.md
